@@ -5,7 +5,7 @@
   <img alt="Program: MSc Autonomous Systems and Intelligent Robots (EIT Digital)" src="https://img.shields.io/badge/Program-MSc%20Autonomous%20Systems%20and%20Intelligent%20Robots%20%28EIT%20Digital%29-1F4E79?style=for-the-badge">
   <img alt="Semester: 1" src="https://img.shields.io/badge/Semester-1-6A1B9A?style=for-the-badge">
   <img alt="Summaries: 23" src="https://img.shields.io/badge/Summaries-23-B26A00?style=for-the-badge">
-  <img alt="Status: In progress" src="https://img.shields.io/badge/Status-In%20progress-B26A00?style=for-the-badge">
+  <img alt="Status: Completed" src="https://img.shields.io/badge/Status-Completed-2E7D32?style=for-the-badge">
 </p>
 
 <p align="center">
